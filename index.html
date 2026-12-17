@@ -1,12 +1,48 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Il mio sito</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciao Firedzoy32</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:'Space Grotesk',sans-serif;color:#fff;text-align:center;padding:72px 20px;
+background:radial-gradient(circle at 15% 10%,#ffb347,transparent 45%),radial-gradient(circle at 90% 85%,#ff3d00,transparent 50%),#a83a00}
+h1{font-size:clamp(2.4rem,9vw,5rem);letter-spacing:-.03em;text-shadow:0 0 30px #ffb347}
+main{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;max-width:760px;margin:56px auto 0}
+section{flex:1 1 280px;padding:32px 24px;border-radius:24px;background:rgba(60,18,0,.4);border:1px solid #ffb86b;box-shadow:0 0 40px rgba(255,140,0,.35);backdrop-filter:blur(10px)}
+h2{margin-bottom:12px}
+a{display:block;margin-top:16px;padding:14px;border-radius:999px;background:linear-gradient(90deg,#ffb020,#ff6a00);color:#2b0d00;font-weight:700;text-decoration:none;transition:box-shadow .2s,transform .2s}
+a:hover,a:focus-visible{box-shadow:0 0 24px #ffd08a;transform:translateY(-2px);outline:2px solid #fff}
+a.discord{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:16px 30px;background:#5865f2;color:#fff}
+.discord img{filter:brightness(0) invert(1)}
+button{display:block;width:100%;margin-top:16px;padding:14px;border:0;border-radius:999px;background:linear-gradient(90deg,#ffb020,#ff6a00);color:#2b0d00;font:700 1rem inherit;font-family:inherit;cursor:pointer;transition:box-shadow .2s,transform .2s}
+button:hover,button:focus-visible{box-shadow:0 0 24px #ffd08a;transform:translateY(-2px);outline:2px solid #fff}
+#id{margin-top:16px;font-size:1.4rem;font-weight:700;text-shadow:0 0 16px #ffb347}
+</style>
 </head>
 <body>
-  <h1>Ciao!</h1>
-  <p>Questo è il mio primo sito.</p>
+<h1>Ciao Firedzoy32</h1>
+<main>
+  <section>
+    <h2>Discord Bot</h2>
+    <button id="contatto" type="button">Contattami su Discord</button>
+    <p id="id" hidden>@firedzoy32gg</p>
+  </section>
+  <section>
+    <h2>Social</h2>
+    <a href="https://www.youtube.com/@Firedzoy32gg" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.twitch.tv/firedzoy32" target="_blank" rel="noopener">Twitch</a>
+    <a href="https://www.tiktok.com/@springtrapdifiducia" target="_blank" rel="noopener">TikTok</a>
+  </section>
+</main>
+<a class="discord" href="https://discord.gg/udy43B6vXf" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/discord.svg" alt="" width="28" height="28">Entra nel mio server Discord</a>
+<script>
+document.getElementById("contatto").addEventListener("click",function(){
+  document.getElementById("id").hidden=false;
+  this.hidden=true;
+});
+</script>
 </body>
 </html>
